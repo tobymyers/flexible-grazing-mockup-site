@@ -36,6 +36,12 @@ const REGIONS = {
   'las-piletas': { label: 'Las Piletas', center: [-120.097, 35.286], zoom: 12.2,
                    detail: { center: [-120.097, 35.286], zoom: 12.2 },
                    files: { exclusion: 'exclusion_recipe' }, dataVer: 'recipe-stream-1', maxCorners: 100 },
+  // Matador Cattle Company's Beaverhead Ranch (pastures from the ranch, Nov 2026); Colin tests it
+  // with the rancher in December. Same recipe as the field-test app (national-v3, stream mode).
+  // Whole-ranch view frames all pastures; the app opens on the busiest blue (west side).
+  'matador-beaverhead': { label: 'Matador Beaverhead', center: [-111.977, 44.635], zoom: 10.2,
+                          detail: { center: [-112.05, 44.615], zoom: 12.6 },
+                          files: { exclusion: 'exclusion_recipe' }, dataVer: 'recipe-stream-v3', maxCorners: 100 },
   'bear-lake':  { label: 'Bear Lake',  center: [-111.302, 41.999], zoom: 12.2,
                   detail: { center: [-111.392, 42.124], zoom: 15.1 } },
   'holland':    { label: 'Big Hole (Holland)', center: [-113.03, 45.29], zoom: 11.6,
